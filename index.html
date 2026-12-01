@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>🌻 Pouki's World</title><meta name="description" content="A small hand-painted world of sunflowers, bees, diaries and a village you can walk through."><link rel="icon" href="favicon.png">
+<meta property="og:title" content="🌻 Pouki's World"><meta property="og:description" content="A small hand-painted world of sunflowers, bees, diaries and a village you can walk through."><meta property="og:type" content="website"><meta property="og:url" content="https://poukisworld.github.io/"><meta property="og:image" content="https://poukisworld.github.io/img/og.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://poukisworld.github.io/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css?v=20261130"></head>
+<body>
+<header class="hero"><div class="fly-box"></div>
+ <div><div class="frame"><img class="girl" src="img/pouki.webp" alt="Pouki holding a sunflower"><img class="wreath" src="img/s/wreath.png" alt=""></div>
+ <h1><img class="ttl" src="img/s/title.png" alt="Pouki"></h1><p class="tagline hand"></p></div>
+ <div class="meadow"></div></header>
+<main>
+<section class="sec" id="diary"><div class="ban"><h2><img src="img/i/diary.webp" alt="">My Diary</h2></div><div class="grid" id="diaryG"></div></section>
+<section class="sec" id="music"><div class="ban"><h2><img src="img/i/music.webp" alt="">Music</h2></div><div id="scBox" style="max-width:760px;margin:0 auto;text-align:center"></div></section>
+<section class="sec" id="videos"><div class="ban"><h2><img src="img/i/videos.webp" alt="">Videos</h2></div><div class="grid" id="vidG"></div></section>
+<section class="sec" id="journal"><div class="ban"><h2><img src="img/i/journal.webp" alt="">Pouki 365 Journal</h2></div><p class="note">One little page for every day of the year.</p><div class="grid" id="jTease"></div><a class="btn" href="journal.html">Open the journal</a></section>
+<section class="sec" id="thoughts"><div class="ban"><h2><img src="img/i/thoughts.webp" alt="">Thoughts</h2></div><div class="notes" id="notes"></div><button class="btn" id="archBtn">Thoughts archive</button></section>
+<section class="sec" id="routine"><div class="ban"><h2><img src="img/i/routine.webp" alt="">Daily Life</h2></div><div class="book" id="routineL"></div></section>
+<section class="sec" id="animals"><div class="ban"><h2><img src="img/i/animals.webp" alt="">Animals</h2></div><p class="note">Tap an animal for a fun fact.</p><div class="ag" id="animalG"></div></section>
+<section class="sec" id="map"><div class="ban"><h2><img src="img/i/map.webp" alt="">Pouki’s Village</h2></div><p class="note">Tap a sign to walk there.</p>
+ <div class="mapbox"><img id="mapImg" alt="Map of Pouki's Village"><div id="spots"></div></div>
+ <div class="portals" id="portals"></div></section>
+<section class="sec" id="projects" hidden><div class="ban"><h2><img src="img/i/journal.webp" alt="">Special Moments</h2></div><div class="grid" id="projG"></div></section>
+</main>
+<footer><div class="plate"><p class="hand" style="font-size:1.5rem;margin-bottom:.4rem">find Pouki around the web</p><div class="social" id="foot-social"></div><p class="hand" style="font-size:1.4rem">made with sunflowers 🌻</p><p style="font-size:.85rem"><a href="journal.html">Journal</a> · <a href="about.html">About this world</a> · <a href="#" id="cookieReset">Cookie choice</a></p></div></footer>
+<button class="sfc" id="sf" aria-label="Collect a sunflower"><img id="jar" src="img/j/jar0.webp" alt=""><span id="sfN">0</span></button>
+<dialog id="giftD"></dialog>
+<dialog id="vidD"><div class="inner"></div><button class="btn" onclick="this.closest('dialog').close()">Close</button></dialog>
+<dialog id="archD" style="max-width:min(94vw,760px)"><div class="notes" id="archG"></div><button class="btn" onclick="this.closest('dialog').close()">Close</button></dialog>
+<script src="data/data.js?v=20261130"></script><script src="js/app.js?v=20261130"></script><script>home()</script></body></html>

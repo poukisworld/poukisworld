@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Site check</title>
+<body style="font:16px/1.6 sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem"><h1>🔍 Site check</h1><p id="top"></p><h2>Google Sheet</h2><ul id="tabs"></ul><h2>Files</h2><p id="sum"></p><ul id="bad"></ul>
+<script src="data/manifest.js?v=20261130"></script><script src="js/app.js?v=20261130"></script><script>
+(async()=>{ if(location.protocol==='file:'){ $('#top').innerHTML='⚠️ You opened this from your computer. Open <b>https://poukisworld.github.io/check.html</b> instead.'; }
+ for(const t of['diary','thoughts','videos','places','routine','animals','gifts','settings','Pouki 365 Journal']){ let n='❌ unreachable'; try{const j=await (await fetch(API+'?tab='+encodeURIComponent(t))).json(); n=j.length?'✅ '+j.length+' rows':'⚪ empty / tab not found (the site uses its built-in copy)'}catch{} $('#tabs').insertAdjacentHTML('beforeend','<li><b>'+t+'</b> — '+n+'</li>')}
+ if(location.protocol!=='file:'){let ok=0,bad=[]; await Promise.all(PW_FILES.map(async f=>{try{const r=await fetch(f,{method:'HEAD',cache:'no-store'}); r.ok?ok++:bad.push(f)}catch{bad.push(f)}}));
+  $('#sum').textContent=ok+' of '+PW_FILES.length+' files found'+(bad.length?' — missing:':' 🎉 everything is uploaded'); $('#bad').innerHTML=bad.map(f=>'<li>❌ '+f+'</li>').join('')}})();
+</script>
